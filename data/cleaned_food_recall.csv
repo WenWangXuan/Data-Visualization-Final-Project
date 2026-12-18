@@ -1,4 +1,4 @@
-year-month,recalling_firm,recall_amount,class_1_count,class_2_count,class_3_count
+year_month,recalling_firm,recall_amount,class_1_count,class_2_count,class_3_count
 2012-05-01,Newly Weds Foods,2,0,2,0
 2012-06-01,Dole Food Company,2,0,0,2
 2012-07-01,"Garden-Fresh Foods, Inc.",80,0,0,80
