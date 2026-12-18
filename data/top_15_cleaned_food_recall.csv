@@ -1,148 +1,265 @@
 year,year_month,recalling_firm,product_recall_amount,class_1_count,class_2_count,class_3_count
-2012,2012-05-01,Newly Weds Foods Inc,2,0,2,0
-2012,2012-05-01,High Liner Foods Inc.,1,0,1,0
-2012,2012-06-01,Dole Fresh Vegetables Inc,2,2,0,0
-2012,2012-07-01,"Garden-Fresh Foods, Inc.",80,80,0,0
-2012,2012-08-01,Dole Fresh Vegetables Inc,1,1,0,0
-2012,2012-09-01,"Sunland, Incorporated",157,157,0,0
+2012,2012-05-01,Newly Weds Foods,2,0,2,0
+2012,2012-06-01,Dole Food Company,2,2,0,0
+2012,2012-07-01,Garden-Fresh Foods,80,80,0,0
+2012,2012-07-01,Sysco,31,31,0,0
+2012,2012-07-01,Whole Foods Market,27,27,0,0
+2012,2012-08-01,Sysco,2,2,0,0
+2012,2012-08-01,Albertsons Companies,1,1,0,0
+2012,2012-08-01,Dole Food Company,1,1,0,0
+2012,2012-08-01,Fresh Express,1,1,0,0
+2012,2012-09-01,Sunland Inc.,157,157,0,0
+2012,2012-09-01,Sysco,7,7,0,0
 2012,2012-09-01,Whole Foods Market,2,2,0,0
-2012,2012-10-01,"Sunland, Incorporated",26,26,0,0
-2012,2012-10-01,Whole Foods Market,2,2,0,0
-2012,2012-10-01,Dole Fresh Vegetables Inc,1,1,0,0
-2012,2012-11-01,Whole Foods Market,1,0,0,1
+2012,2012-09-01,Fresh Express,1,1,0,0
+2012,2012-09-01,The Kroger Co.,1,1,0,0
+2012,2012-10-01,Sunland Inc.,26,26,0,0
+2012,2012-10-01,Whole Foods Market,6,5,1,0
+2012,2012-10-01,Dole Food Company,1,1,0,0
+2012,2012-11-01,Whole Foods Market,3,2,0,1
+2012,2012-11-01,Fresh Express,1,1,0,0
+2012,2012-11-01,The Kroger Co.,1,1,0,0
 2012,2012-12-01,Whole Foods Market,1,0,1,0
-2013,2013-01-01,Whole Foods Market,1,1,0,0
+2013,2013-01-01,Whole Foods Market,4,4,0,0
+2013,2013-02-01,The Kroger Co.,2,0,2,0
 2013,2013-03-01,Whole Foods Market,1,1,0,0
 2013,2013-04-01,Whole Foods Market,1,0,1,0
-2013,2013-06-01,"Garden-Fresh Foods, Inc.",1,0,1,0
-2013,2013-07-01,Whole Foods Market,2,2,0,0
+2013,2013-05-01,Whole Foods Market,2,2,0,0
+2013,2013-06-01,Garden-Fresh Foods,1,0,1,0
+2013,2013-06-01,The Kroger Co.,1,1,0,0
+2013,2013-07-01,Whole Foods Market,3,3,0,0
 2013,2013-08-01,Whole Foods Market,2,2,0,0
-2013,2013-08-01,"Garden-Fresh Foods, Inc.",1,1,0,0
-2013,2013-09-01,"Garden-Fresh Foods, Inc.",54,53,1,0
-2013,2013-10-01,"Reser's Fine Foods, Inc.",179,170,9,0
-2013,2013-10-01,"Garden-Fresh Foods, Inc.",178,169,9,0
-2013,2013-11-01,"Garden-Fresh Foods, Inc.",204,196,8,0
+2013,2013-08-01,Garden-Fresh Foods,1,1,0,0
+2013,2013-09-01,Garden-Fresh Foods,54,53,1,0
+2013,2013-09-01,Albertsons Companies,3,2,1,0
+2013,2013-10-01,Reser's Fine Foods,179,170,9,0
+2013,2013-10-01,Garden-Fresh Foods,178,169,9,0
+2013,2013-11-01,Garden-Fresh Foods,204,196,8,0
 2013,2013-11-01,Whole Foods Market,2,0,2,0
-2014,2014-03-01,"Good Herbs, Inc.",102,0,102,0
-2014,2014-03-01,Dole Fresh Vegetables Inc,1,1,0,0
-2014,2014-04-01,Whole Foods Market,1,0,1,0
-2014,2014-05-01,"Good Herbs, Inc.",195,0,195,0
-2014,2014-07-01,Whole Foods Market,60,0,60,0
-2014,2014-08-01,Dole Fresh Vegetables Inc,2,2,0,0
-2014,2014-08-01,"Garden-Fresh Foods, Inc.",1,1,0,0
+2013,2013-12-01,Albertsons Companies,1,0,0,1
+2014,2014-02-01,Whole Foods Market,1,1,0,0
+2014,2014-03-01,Good Herbs,102,0,102,0
+2014,2014-03-01,Dole Food Company,1,1,0,0
+2014,2014-03-01,Whole Foods Market,1,0,1,0
+2014,2014-04-01,The Kroger Co.,3,3,0,0
+2014,2014-04-01,Whole Foods Market,3,1,2,0
+2014,2014-05-01,Good Herbs,195,0,195,0
+2014,2014-05-01,Whole Foods Market,1,1,0,0
+2014,2014-06-01,Dole Food Company,1,1,0,0
+2014,2014-07-01,Whole Foods Market,62,1,61,0
+2014,2014-08-01,Dole Food Company,2,2,0,0
+2014,2014-08-01,Garden-Fresh Foods,1,1,0,0
+2014,2014-09-01,Whole Foods Market,1,1,0,0
+2014,2014-10-01,Whole Foods Market,2,1,1,0
+2014,2014-11-01,Whole Foods Market,2,2,0,0
+2014,2014-11-01,The Kroger Co.,1,1,0,0
 2014,2014-12-01,Whole Foods Market,5,5,0,0
-2015,2015-01-01,Whole Foods Market,1,1,0,0
-2015,2015-02-01,Whole Foods Market,34,6,28,0
-2015,2015-03-01,"Blue Bell Creameries, L.P.",230,230,0,0
-2015,2015-04-01,Whole Foods Market,1,1,0,0
+2014,2014-12-01,Albertsons Companies,1,1,0,0
+2014,2014-12-01,The Kroger Co.,1,1,0,0
+2015,2015-01-01,Whole Foods Market,2,1,1,0
+2015,2015-02-01,Whole Foods Market,36,8,28,0
+2015,2015-03-01,Blue Bell Creameries,230,230,0,0
+2015,2015-03-01,Whole Foods Market,1,1,0,0
+2015,2015-04-01,Whole Foods Market,2,1,1,0
+2015,2015-05-01,The Kroger Co.,1,1,0,0
 2015,2015-05-01,Whole Foods Market,1,0,1,0
-2015,2015-06-01,"Garden-Fresh Foods, Inc.",1,1,0,0
+2015,2015-06-01,Garden-Fresh Foods,1,1,0,0
+2015,2015-06-01,Sysco,1,0,0,1
 2015,2015-06-01,Whole Foods Market,1,1,0,0
-2015,2015-10-01,Dole Fresh Vegetables Inc,1,1,0,0
-2015,2015-10-01,Whole Foods Market,1,1,0,0
+2015,2015-07-01,The Kroger Co.,4,4,0,0
+2015,2015-07-01,Whole Foods Market,3,3,0,0
+2015,2015-10-01,Whole Foods Market,9,9,0,0
+2015,2015-10-01,Dole Food Company,1,1,0,0
+2015,2015-10-01,The Kroger Co.,1,1,0,0
+2015,2015-11-01,The Kroger Co.,2,1,1,0
 2015,2015-12-01,Whole Foods Market,7,0,7,0
-2016,2016-01-01,Dole Fresh Vegetables Inc,40,40,0,0
+2015,2015-12-01,Sysco,2,2,0,0
+2015,2015-12-01,Albertsons Companies,1,0,1,0
+2015,2015-12-01,Reser's Fine Foods,1,0,1,0
+2016,2016-01-01,Dole Food Company,40,40,0,0
+2016,2016-01-01,Albertsons Companies,11,0,11,0
+2016,2016-01-01,Fresh Express,1,1,0,0
 2016,2016-02-01,Whole Foods Market,2,2,0,0
+2016,2016-02-01,Fresh Express,1,1,0,0
+2016,2016-02-01,The Kroger Co.,1,1,0,0
+2016,2016-03-01,The Kroger Co.,2,1,1,0
 2016,2016-03-01,Whole Foods Market,1,0,1,0
-2016,2016-05-01,"Garden-Fresh Foods, Inc.",3,3,0,0
-2016,2016-05-01,"Blue Bell Creameries, L.P.",1,0,1,0
-2016,2016-05-01,Whole Foods Market,1,1,0,0
-2016,2016-07-01,Newly Weds Foods Inc,2,2,0,0
-2016,2016-08-01,Whole Foods Market,8,8,0,0
-2016,2016-08-01,Newly Weds Foods Inc,1,0,0,1
-2016,2016-09-01,"Blue Bell Creameries, L.P.",4,4,0,0
-2017,2017-03-01,Whole Foods Market,5,5,0,0
-2017,2017-03-01,"Reser's Fine Foods, Inc.",1,1,0,0
-2017,2017-04-01,Whole Foods Market,2,1,1,0
-2017,2017-05-01,Newly Weds Foods Inc,307,0,307,0
-2017,2017-06-01,High Liner Foods Inc.,155,0,155,0
-2017,2017-10-01,Whole Foods Market,4,4,0,0
-2017,2017-10-01,Working Cow Homemade Inc.,3,3,0,0
+2016,2016-04-01,Reser's Fine Foods,8,8,0,0
+2016,2016-04-01,The Kroger Co.,4,0,4,0
+2016,2016-04-01,Whole Foods Market,1,1,0,0
+2016,2016-05-01,The Kroger Co.,7,7,0,0
+2016,2016-05-01,Whole Foods Market,4,4,0,0
+2016,2016-05-01,Garden-Fresh Foods,3,3,0,0
+2016,2016-05-01,Blue Bell Creameries,1,0,1,0
+2016,2016-05-01,Fresh Express,1,1,0,0
+2016,2016-06-01,Fresh Express,1,0,1,0
+2016,2016-06-01,The Kroger Co.,1,0,1,0
+2016,2016-07-01,Newly Weds Foods,2,2,0,0
+2016,2016-08-01,Whole Foods Market,9,8,1,0
+2016,2016-08-01,Newly Weds Foods,1,0,0,1
+2016,2016-09-01,Blue Bell Creameries,4,4,0,0
+2016,2016-09-01,Fresh Express,1,1,0,0
+2016,2016-11-01,Whole Foods Market,3,1,2,0
+2016,2016-12-01,Albertsons Companies,1,0,1,0
+2016,2016-12-01,Fresh Express,1,1,0,0
+2016,2016-12-01,Whole Foods Market,1,0,1,0
+2017,2017-01-01,Whole Foods Market,7,7,0,0
+2017,2017-01-01,The Kroger Co.,1,0,1,0
+2017,2017-02-01,Whole Foods Market,2,2,0,0
+2017,2017-02-01,Sysco,1,1,0,0
+2017,2017-02-01,The Kroger Co.,1,1,0,0
+2017,2017-03-01,Whole Foods Market,6,6,0,0
+2017,2017-03-01,Reser's Fine Foods,1,1,0,0
+2017,2017-04-01,Whole Foods Market,3,2,1,0
+2017,2017-04-01,Fresh Express,1,0,1,0
+2017,2017-05-01,Newly Weds Foods,307,0,307,0
+2017,2017-05-01,Whole Foods Market,1,1,0,0
+2017,2017-06-01,The Kroger Co.,1,1,0,0
+2017,2017-07-01,The Kroger Co.,1,0,1,0
+2017,2017-09-01,The Kroger Co.,1,1,0,0
+2017,2017-10-01,Albertsons Companies,32,17,15,0
+2017,2017-10-01,The Kroger Co.,9,4,5,0
+2017,2017-10-01,Whole Foods Market,5,5,0,0
+2017,2017-12-01,The Kroger Co.,1,0,1,0
+2018,2018-01-01,Whole Foods Market,1,0,1,0
 2018,2018-03-01,Target Corporation,174,0,174,0
-2018,2018-03-01,Newly Weds Foods Inc,5,0,5,0
+2018,2018-03-01,Newly Weds Foods,5,0,5,0
 2018,2018-03-01,Whole Foods Market,1,1,0,0
-2018,2018-05-01,Newly Weds Foods Inc,1,0,1,0
-2018,2018-06-01,"Blue Bell Creameries, L.P.",1,0,0,1
-2018,2018-08-01,"Reser's Fine Foods, Inc.",3,0,3,0
-2018,2018-08-01,Dole Fresh Vegetables Inc,1,0,1,0
-2018,2018-09-01,Working Cow Homemade Inc.,142,142,0,0
+2018,2018-05-01,Newly Weds Foods,1,0,1,0
+2018,2018-06-01,Blue Bell Creameries,1,0,0,1
+2018,2018-07-01,Whole Foods Market,17,17,0,0
+2018,2018-07-01,Fresh Express,3,0,3,0
+2018,2018-08-01,Reser's Fine Foods,3,0,3,0
+2018,2018-08-01,Dole Food Company,1,0,1,0
+2018,2018-09-01,Albertsons Companies,1,0,1,0
+2018,2018-09-01,The Kroger Co.,1,0,1,0
 2018,2018-09-01,Whole Foods Market,1,0,1,0
+2018,2018-10-01,The Kroger Co.,2,1,0,1
+2018,2018-11-01,Sysco,83,0,83,0
+2018,2018-11-01,The Kroger Co.,1,0,1,0
 2019,2019-01-01,Whole Foods Market,30,30,0,0
-2019,2019-02-01,Albertsons Companies LLC,1,0,1,0
+2019,2019-02-01,Albertsons Companies,1,0,1,0
 2019,2019-02-01,Whole Foods Market,1,1,0,0
-2019,2019-03-01,Newly Weds Foods Inc,28,0,28,0
-2019,2019-06-01,"C & S Wholesale Grocers, Inc.",282,0,282,0
+2019,2019-03-01,Newly Weds Foods,28,0,28,0
+2019,2019-05-01,Dole Food Company,2,0,2,0
+2019,2019-06-01,C&S Wholesale Grocers,282,0,282,0
+2019,2019-06-01,The Kroger Co.,2,2,0,0
 2019,2019-06-01,Whole Foods Market,1,1,0,0
-2019,2019-08-01,Dole Fresh Vegetables Inc,1,1,0,0
-2019,2019-08-01,High Liner Foods Inc.,1,0,1,0
+2019,2019-08-01,Dole Food Company,1,1,0,0
 2019,2019-08-01,Whole Foods Market,1,1,0,0
 2019,2019-09-01,Whole Foods Market,2,1,0,1
-2019,2019-10-01,"Blue Bell Creameries, L.P.",1,0,1,0
+2019,2019-10-01,The Kroger Co.,3,0,3,0
+2019,2019-10-01,Blue Bell Creameries,1,0,1,0
+2019,2019-10-01,Dole Food Company,1,0,1,0
 2019,2019-10-01,Whole Foods Market,1,1,0,0
 2019,2019-11-01,Whole Foods Market,48,40,8,0
 2019,2019-12-01,Whole Foods Market,2,2,0,0
-2019,2019-12-01,Dole Fresh Vegetables Inc,1,1,0,0
+2019,2019-12-01,Dole Food Company,1,1,0,0
 2020,2020-02-01,Whole Foods Market,4,4,0,0
-2020,2020-03-01,Dole Fresh Vegetables Inc,1,1,0,0
+2020,2020-02-01,The Kroger Co.,1,0,1,0
+2020,2020-03-01,The Kroger Co.,2,0,2,0
+2020,2020-03-01,Dole Food Company,1,1,0,0
 2020,2020-03-01,Whole Foods Market,1,1,0,0
 2020,2020-04-01,Whole Foods Market,2,2,0,0
-2020,2020-04-01,Dole Fresh Vegetables Inc,1,0,0,1
+2020,2020-04-01,Dole Food Company,1,0,0,1
+2020,2020-06-01,Fresh Express,85,1,84,0
 2020,2020-06-01,Whole Foods Market,1,0,1,0
 2020,2020-07-01,Whole Foods Market,2,2,0,0
+2020,2020-08-01,The Kroger Co.,15,15,0,0
 2020,2020-08-01,Whole Foods Market,5,5,0,0
-2020,2020-08-01,High Liner Foods Inc.,1,0,1,0
-2020,2020-09-01,Newly Weds Foods Inc,2,2,0,0
+2020,2020-09-01,Newly Weds Foods,2,2,0,0
 2020,2020-10-01,Whole Foods Market,7,7,0,0
-2020,2020-10-01,Dole Fresh Vegetables Inc,1,0,0,1
-2020,2020-11-01,Dole Fresh Vegetables Inc,2,1,0,1
+2020,2020-10-01,Dole Food Company,1,0,0,1
+2020,2020-11-01,Dole Food Company,2,1,0,1
+2020,2020-11-01,The Kroger Co.,2,0,2,0
+2020,2020-11-01,Fresh Express,1,1,0,0
 2020,2020-11-01,Whole Foods Market,1,1,0,0
-2021,2021-01-01,Dole Fresh Vegetables Inc,2,2,0,0
-2021,2021-02-01,Dole Fresh Vegetables Inc,1,0,1,0
+2021,2021-01-01,Dole Food Company,2,2,0,0
+2021,2021-02-01,Dole Food Company,1,0,1,0
+2021,2021-03-01,The Kroger Co.,1,1,0,0
 2021,2021-03-01,Whole Foods Market,1,1,0,0
-2021,2021-04-01,Newly Weds Foods Inc,21,0,21,0
-2021,2021-04-01,"Reser's Fine Foods, Inc.",1,0,1,0
-2021,2021-05-01,"Reser's Fine Foods, Inc.",1,1,0,0
+2021,2021-04-01,Newly Weds Foods,21,0,21,0
+2021,2021-04-01,Albertsons Companies,1,1,0,0
+2021,2021-04-01,Reser's Fine Foods,1,0,1,0
+2021,2021-05-01,Dole Food Company,1,0,0,1
+2021,2021-05-01,Reser's Fine Foods,1,1,0,0
+2021,2021-05-01,The Kroger Co.,1,1,0,0
+2021,2021-06-01,Dole Food Company,1,0,1,0
 2021,2021-07-01,Whole Foods Market,1,1,0,0
-2021,2021-09-01,Dole Fresh Vegetables Inc,1,0,1,0
-2021,2021-10-01,Dole Fresh Vegetables Inc,4,4,0,0
-2021,2021-11-01,Newly Weds Foods Inc,1,0,1,0
-2021,2021-12-01,Dole Fresh Vegetables Inc,65,65,0,0
-2022,2022-01-01,Dole Fresh Vegetables Inc,51,51,0,0
-2022,2022-02-01,Albertsons Companies LLC,1,0,1,0
-2022,2022-02-01,"Garden-Fresh Foods, Inc.",1,1,0,0
-2022,2022-05-01,Albertsons Companies LLC,8,8,0,0
-2022,2022-06-01,Dole Fresh Vegetables Inc,1,0,0,1
-2022,2022-07-01,Albertsons Companies LLC,3,3,0,0
-2022,2022-08-01,Albertsons Companies LLC,2,1,1,0
-2022,2022-10-01,Albertsons Companies LLC,2,2,0,0
-2022,2022-11-01,Dole Fresh Vegetables Inc,12,0,0,12
-2023,2023-02-01,"FRESH IDEATION FOOD GROUP, LLC dba Fresh Creative Cuisine",351,351,0,0
-2023,2023-04-01,Albertsons Companies LLC,2,0,0,2
-2023,2023-04-01,Dole Fresh Vegetables Inc,1,0,1,0
-2023,2023-05-01,"Newly Weds Foods, Inc.",162,162,0,0
-2023,2023-05-01,Albertsons Companies LLC,1,1,0,0
-2023,2023-07-01,"Newly Weds Foods, Inc.",3,0,0,3
-2024,2024-01-01,"Reser's Fine Foods, Inc.",1,0,1,0
-2024,2024-02-01,"Reser's Fine Foods, Inc.",5,5,0,0
-2024,2024-02-01,Dole Fresh Vegetables Inc,3,3,0,0
-2024,2024-03-01,Albertsons Companies LLC,1,0,1,0
-2024,2024-05-01,"Newly Weds Foods, Inc.",4,4,0,0
-2024,2024-05-01,"Reser's Fine Foods, Inc.",1,0,1,0
-2024,2024-07-01,"Reser's Fine Foods, Inc.",14,0,14,0
-2024,2024-08-01,"Reser's Fine Foods, Inc.",6,0,6,0
-2024,2024-10-01,"Reser's Fine Foods, Inc.",13,1,12,0
-2024,2024-10-01,Albertsons Companies LLC,3,1,2,0
-2024,2024-12-01,"Reser's Fine Foods, Inc.",3,3,0,0
+2021,2021-08-01,Sysco,11,0,11,0
+2021,2021-09-01,Whole Foods Market,3,3,0,0
+2021,2021-09-01,Dole Food Company,1,0,1,0
+2021,2021-10-01,The Kroger Co.,16,0,15,1
+2021,2021-10-01,Dole Food Company,4,4,0,0
+2021,2021-10-01,Sysco,3,3,0,0
+2021,2021-11-01,Newly Weds Foods,1,0,1,0
+2021,2021-11-01,Whole Foods Market,1,1,0,0
+2021,2021-12-01,Fresh Express,72,72,0,0
+2021,2021-12-01,Dole Food Company,65,65,0,0
+2022,2022-01-01,Dole Food Company,51,51,0,0
+2022,2022-02-01,Albertsons Companies,1,0,1,0
+2022,2022-02-01,Garden-Fresh Foods,1,1,0,0
+2022,2022-02-01,Whole Foods Market,1,1,0,0
+2022,2022-05-01,Albertsons Companies,9,9,0,0
+2022,2022-06-01,Dole Food Company,1,0,0,1
+2022,2022-07-01,Albertsons Companies,3,3,0,0
+2022,2022-08-01,Albertsons Companies,2,1,1,0
+2022,2022-09-01,Whole Foods Market,1,1,0,0
+2022,2022-10-01,Albertsons Companies,2,2,0,0
+2022,2022-10-01,Whole Foods Market,1,1,0,0
+2022,2022-11-01,Dole Food Company,12,0,0,12
+2022,2022-12-01,Sysco,8,8,0,0
+2023,2023-02-01,Fresh Ideation Food Group,351,351,0,0
+2023,2023-04-01,Albertsons Companies,2,0,0,2
+2023,2023-04-01,Fresh Express,2,2,0,0
+2023,2023-04-01,Dole Food Company,1,0,1,0
+2023,2023-05-01,Newly Weds Foods,162,162,0,0
+2023,2023-05-01,Albertsons Companies,1,1,0,0
+2023,2023-07-01,C&S Wholesale Grocers,7,0,7,0
+2023,2023-07-01,Newly Weds Foods,3,0,0,3
+2023,2023-09-01,Albertsons Companies,1,0,1,0
+2023,2023-10-01,Albertsons Companies,3,3,0,0
+2023,2023-10-01,The Kroger Co.,1,1,0,0
+2023,2023-11-01,Sysco,10,10,0,0
+2023,2023-12-01,Fresh Express,2,2,0,0
+2024,2024-01-01,Reser's Fine Foods,1,0,1,0
+2024,2024-02-01,Reser's Fine Foods,5,5,0,0
+2024,2024-02-01,Dole Food Company,3,3,0,0
+2024,2024-02-01,Fresh Express,2,2,0,0
+2024,2024-03-01,Albertsons Companies,1,0,1,0
+2024,2024-05-01,Newly Weds Foods,4,4,0,0
+2024,2024-05-01,Reser's Fine Foods,1,0,1,0
+2024,2024-07-01,Reser's Fine Foods,14,0,14,0
+2024,2024-08-01,Reser's Fine Foods,6,0,6,0
+2024,2024-10-01,Reser's Fine Foods,13,1,12,0
+2024,2024-10-01,Albertsons Companies,3,1,2,0
+2024,2024-10-01,Fresh Express,2,2,0,0
+2024,2024-10-01,The Kroger Co.,2,0,2,0
+2024,2024-10-01,Sysco,1,1,0,0
+2024,2024-11-01,The Kroger Co.,4,4,0,0
+2024,2024-11-01,Sysco,2,2,0,0
+2024,2024-12-01,Reser's Fine Foods,3,3,0,0
+2025,2025-01-01,Sysco,1,1,0,0
 2025,2025-01-01,Target Corporation,1,0,1,0
-2025,2025-03-01,"Reser's Fine Foods, Inc.",1,1,0,0
-2025,2025-05-01,Albertsons Companies LLC,1,1,0,0
+2025,2025-03-01,Reser's Fine Foods,1,1,0,0
+2025,2025-05-01,The Kroger Co.,64,64,0,0
+2025,2025-05-01,Sysco,6,6,0,0
+2025,2025-05-01,Albertsons Companies,1,1,0,0
+2025,2025-05-01,Reser's Fine Foods,1,1,0,0
 2025,2025-05-01,Target Corporation,1,1,0,0
-2025,2025-07-01,Albertsons Companies LLC,13,13,0,0
-2025,2025-07-01,"Newly Weds Foods, Inc.",13,13,0,0
-2025,2025-07-01,"Reser's Fine Foods, Inc.",6,6,0,0
-2025,2025-09-01,Albertsons Companies LLC,10,10,0,0
-2025,2025-09-01,"Reser's Fine Foods, Inc.",3,3,0,0
-2026,2026-01-01,"Reser's Fine Foods, Inc.",1,1,0,0
-2026,2026-03-01,Albertsons Companies LLC,1,0,1,0
+2025,2025-07-01,Albertsons Companies,13,13,0,0
+2025,2025-07-01,Newly Weds Foods,13,13,0,0
+2025,2025-07-01,Reser's Fine Foods,6,6,0,0
+2025,2025-09-01,Albertsons Companies,10,10,0,0
+2025,2025-09-01,Reser's Fine Foods,3,3,0,0
+2025,2025-09-01,The Kroger Co.,3,3,0,0
+2025,2025-09-01,Garden-Fresh Foods,1,1,0,0
+2025,2025-09-01,Whole Foods Market,1,1,0,0
+2025,2025-10-01,Whole Foods Market,2,2,0,0
+2025,2025-12-01,Whole Foods Market,1,1,0,0
+2026,2026-01-01,Reser's Fine Foods,1,1,0,0
+2026,2026-03-01,Albertsons Companies,1,0,1,0
 2026,2026-04-01,Target Corporation,1,0,1,0
-2026,2026-05-01,Albertsons Companies LLC,107,0,57,50
+2026,2026-05-01,Albertsons Companies,107,0,57,50
+2026,2026-08-01,Whole Foods Market,8,8,0,0
+2026,2026-09-01,Whole Foods Market,1,1,0,0

@@ -7,6 +7,10 @@
 
 
 firm_regex = [
+    ("Fresh Ideation Food Group", r"\bfresh ideation\b"),
+    ("Garden-Fresh Foods",        r"\bgarden[- ]fresh foods\b"),
+    ("Good Herbs",                r"\bgood herbs\b"),
+    ("Sunland Inc.",              r"\bsunland\b"),
     ("Whole Foods Market",        r"\bwfm\b|\bwhole ?foods?\b"),
     ("Sam's Club",                r"\bsam['’]?s club\b"),               
     ("Walmart Inc.",              r"\bwal[- ]?mart\b"),
