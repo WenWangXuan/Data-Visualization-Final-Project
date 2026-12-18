@@ -177,10 +177,9 @@ firm_regex = [
     ("Rose Acre Farms",           r"\brose acre\b"),
     ("Michael Foods",             r"\bmichael foods\b"),
 
-    # Seafood and sugar
     ("Bumble Bee Foods",          r"\bbumble bee\b"),
     ("Chicken of the Sea (Tri-Union)", r"\bchicken of the sea\b|\btri[- ]?union\b"),
-    ("Slade Gorton & Co.",        r"\bslade gorton\b"),                   # before Gorton's
+    ("Slade Gorton & Co.",        r"\bslade gorton\b"),                   
     ("Gorton's Seafood",          r"\bgorton['’]?s\b"),
     ("High Liner Foods",          r"\bhigh liner\b"),
     ("Trident Seafoods",          r"\btrident seafoods\b"),
