@@ -124,7 +124,7 @@ firm_regex = [
     ("Fresh Del Monte Produce",   r"\bfresh del monte\b"),                
     ("Del Monte Foods",           r"\bdel monte\b"),
     ("Dole Food Company",         r"\bdole\b"),
-    ("Chiquita Brands",           r"\bchiquita\b"),
+    ("Chiquita Brands",           r"\bchiquita\b|\bfresh express\b"),
     ("Fresh Express",             r"\bfresh express\b"),
     ("Taylor Farms",              r"\btaylor farms\b"),
     ("Driscoll's",                r"\bdriscoll['’]?s\b"),
@@ -192,7 +192,7 @@ firm_regex = [
     ("American Sugar Refining (Domino)", r"\bamerican sugar refining\b|\bdomino (foods|sugar)\b"),
 
     ("The Coca-Cola Company",     r"\bcoca[- ]?cola\b"),
-    ("PepsiCo",                   r"\bpepsi|\bfrito[- ]?lay\b|\bquaker oats\b"),
+    ("PepsiCo",                   r"\bpepsi|\bfrito[- ]?lay\b|\bquaker oats\b|\bgatorade\b"),
     ("Keurig Dr Pepper",          r"\bkeurig\b|\bdr\.? ?pepper\b"),
     ("Tropicana Products",        r"\btropicana\b"),
     ("Gatorade",                  r"\bgatorade\b"),
