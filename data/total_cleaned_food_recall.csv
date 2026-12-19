@@ -1,4 +1,4 @@
-year,year_month,recalling_firm,product_recall_amount,class_1_count,class_2_count,class_3_count
+year,year_month,recalling_firm,number_of_unique_recall_incidents,class_1_count,class_2_count,class_3_count
 2008,2008-06-01,Sonora Mills Foods,3,0,3,0
 2008,2008-06-01,Servatii Inc,1,0,1,0
 2008,2008-07-01,Jenis Splendid Ice Creams LLC,26,0,26,0
