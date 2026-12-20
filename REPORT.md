@@ -21,6 +21,7 @@ Firms with worse food safety are a mix of one-off spikes in incidents (Garden-Fr
 The insight is easier to see because you can track the growth of the bars as time passes alongside the proportions. Additionally, you can notice spikes in incidents. In contrast with Altair, while you can see the times of recalls and spikes in chart one, you can’t tell the proportions unless you use the second chart. Thus, the animation is easier to see as it provides a way to combine the information from both charts and also provides extra utility in being able to see growths and spikes live versus just looking at two charts.
 
 However, there are still advantages to the static visualization, as it is easier to look directly at when an incident happens on the heatmap since the bar chart race can be somewhat jumpy. You could pause it, but it is still more difficult to see compared to the static chart.
+
 ![Altair Heatmap of Food Recalls](images/altair_heatmap.png)
 ![Altair Stacked Bar Chart of Recall Severity](images/altair_stacked_bar.png)
 
