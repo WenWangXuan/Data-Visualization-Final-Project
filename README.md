@@ -4,4 +4,4 @@
 
 **Observable Link:** https://observablehq.com/@wen-wang/analysis-on-fda-food-and-supplement-recalls-in-the-us-2012-2026
 
-**Video Link:** 
+**Video Link:** https://youtu.be/zfSwugGIX4Q
