@@ -16,15 +16,13 @@ Top 15 firms were selected for the Altair visualization as a static chart doesn�
 
 Firms with worse food safety are a mix of one-off spikes in incidents (Garden-Fresh Foods, spike in 2013), continuous incidents over the years (Whole Foods Markets), or a combination of both (Newly Weds Foods). Firms with the worst food safety also tend to have a very large majority of class two and class one severity incidents with a 99% proportion of severity two if they don’t have class one incidents, and all top firms except one have over 50% of the proportion belonging to class one incidents.
 
-![Altair Heatmap of Food Recalls](images/altair_heatmap.png)
-
-![Altair Stacked Bar Chart of Recall Severity](images/altair_stacked_bar.png)
-
 ## Static vs. Animated
 
 The insight is easier to see because you can track the growth of the bars as time passes alongside the proportions. Additionally, you can notice spikes in incidents. In contrast with Altair, while you can see the times of recalls and spikes in chart one, you can’t tell the proportions unless you use the second chart. Thus, the animation is easier to see as it provides a way to combine the information from both charts and also provides extra utility in being able to see growths and spikes live versus just looking at two charts.
 
 However, there are still advantages to the static visualization, as it is easier to look directly at when an incident happens on the heatmap since the bar chart race can be somewhat jumpy. You could pause it, but it is still more difficult to see compared to the static chart.
+![Altair Heatmap of Food Recalls](images/altair_heatmap.png)
+![Altair Stacked Bar Chart of Recall Severity](images/altair_stacked_bar.png)
 
 ![D3 Bar Chart Race](images/d3_bar_chart_race.png)
 
